@@ -218,7 +218,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
 async function main() {
     if (!process.argv[2]) {
         console.error('Error: Redis URL is required');
-        console.error('Usage: npx @gongrzhe/server-redis redis://host:port');
+        console.error('Usage: npx @iflow-mcp/server-redis-mcp redis://host:port');
         process.exit(1);
     }
 
